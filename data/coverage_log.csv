@@ -79,3 +79,4 @@ date,source,airline_legs,complete,complete_inferred,partial,cruise_only,routes_b
 2026-12-17,prod,2565,444,550,1362,209,279
 2026-12-18,prod,2183,329,435,1191,228,234
 2026-12-19,prod,2509,401,489,1393,226,225
+2026-12-20,prod,2158,383,340,1235,200,181
